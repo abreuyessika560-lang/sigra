@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "proyecto-sigra",
+  "private_key_id": "cef4950c3919ee327e874d8e8d1e277a58681268",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDbjFqhadBtLs8u\nUk00EdwJovocOaiDnm4jXfluoP+eOc8EFWgneya8AdN4nsHTuEOO12qutL0YiQYw\nXBiBUWjho/59wlQDPtaD3Hcd32lXvuikuK2vzbjISjIJTNCDOSHxfOCE2F1pNOOM\nJS9MGL/Qm+3cUy52BPhrCU0Y0YBdp/AP+d+pBww9h7rWcq5ztV7xLkTBXRDZi8Jf\nbyg9IZ09mwkzQmx2071MHgdofP8A8ezm2oj/KFYuQwRDivih0HAyW7m9WsACqBYm\n5y13E202wXbo3gDzI5kPovbpnRhSKQOAnTD4IbrA/lVL6UPqaf6EBKrx935m+sQS\nOajPfB0HAgMBAAECggEAJ85mXk7LqggrK1hjxBWa4ippE7YGjjqq+IGg6ISLZDpS\nBQkGleX3y22/VGbgeM03fo4jOyLtCCZL93ezP7ste3/a9B1IU0BQ756JAGMR/AVS\ntA8B+tafcr01HkeNpMU2mMzN/ngmU51xxma1kSQJnz6uXVy9l0tmaS3KCz5s+k3S\n+oNXJE3eQJLJvZDO7mKG4yf1eSaacW84BA1oxtME6hUz3phxikBL8QCeaYbAnDrd\n675N+UEv4/dxlwdeS04Sy9R1QJaB+iTnZWdYg0zLDzLETOk2V70aF4oarmU2qEek\nF53uEgKrmeUryNygJ515nG5gX+/qbMyGKETKIT/QhQKBgQD/0zAp52wJIbu3n33w\nS0cdkdTajbX2mWUk9HkYvcN3ZeVF3t+Z81baRWDmAyVuYV+vSbC4WL5/ATdHxXKj\n1XtQRO64idIShOZ5Kj955uZPcxQkdl+hG04WPygzz2YhXoTMxpkffkaQ8ZkvUfsJ\ntBPwhU9PvPrtktLco1lYsmzDWwKBgQDbss+6cGTkROnP9ARRw7OGcIM6wkY3QlhJ\nTZZPhanAmpNY1y939XMqjAKtYHKs7BCSuOWRnvdnqM+CDeSuwKtMuFiRczlW5sbI\ncicE6UmfVPb14N1hFTyHVeuuhxHJ8iNAnuQitnR7GGcgZUbkfjzHQZ1OZyVtbUWw\noQAKAe/YxQKBgQDcAJpi7woRsFjmyNpdU9+MpmUOrt/VeoVpCnU5ubfnblGFjO1u\nT75ZZ2C1be86xbKr5At9/ZOVVU5dAohcLLMnjKBfQubN1kz91j9QbimSGb0wvjvv\nKLQ2nYnNRIboG4jJMeFtHANDkwHRmAbziVG8fmh+gl6pAKMl67Ries7eEQKBgQCM\nL4rxMiqOpZJ0CQaAjdmN3Vk/MxvOwtzG2WUiFO3+YiPHOnelmc8ExRYoPzStNmxU\n0vpZcw/26vaNzAOxpmsnpzGMjfN2igcpe/192sYJjxOOTQ+1lPFsgdzDHpixPXpV\nD44OwFGPAkE7oKQdxJdPpYSUtKhjLKidTf5SZG4A6QKBgQC2GcjImL1PkdrbUkXZ\n7hGXytFm154Sb5RQeu2+syHYl9dvXurmdnxVwc+4lYPCY3tkjYgTg9Jv6MX/El+0\nL2kP30bP6Hos9ovBpO/E9hrUmhU5BZncyNve1c2Pj6riCdb5MFL66HvYJ4onjqFv\nEvK6omgZ3dwTWGlAd5eyJpI7cQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@proyecto-sigra.iam.gserviceaccount.com",
+  "client_id": "107381244518525316855",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40proyecto-sigra.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
